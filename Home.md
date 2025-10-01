@@ -63,7 +63,7 @@ O firmware deve responder corretamente a todos os comandos via Serial e enviar a
 
 Software tradutor ou de interface de comunicação entre o sistema operacional e a placa ESP32 (hardware). Suas funcionalidaddes são:
 * Identificar o Dispositivo conectando o SmartLamp por meio da VendorID e ProductID;
-* POssibilitar o sue carregamento e verificação de atividade;
+* Possibilitar o sue carregamento e verificação de atividade;
 * Escrever no dispositivo, placa EPS32;
 * Ler do dispositivo, placa EPS32;
 
@@ -86,50 +86,31 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Carlos Bruno Oliveira Lopes**
 
-* _**[2.1 ‐ Login Screen Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/2.1-%E2%80%90-Login-Screen-Composable)**_: Criar a função composable da tela de login.
-  * Definir o layout do conteudo principal usando Column e Rows
-  * Definir um preview para Tela de Login
+* [Tarefa 1.1](): Teste de Conexão da Placa (Hello World)
+  * Conectar a placa ESP32 ao computador via cabo USB;
+  * Abrir a Arduino IDE, selecionar o modelo correto da placa ESP32 (Board) e a porta serial (Port) correspondente;
+  * Escrever um sketch que inicializa a comunicação serial e imprima uma mensagem de sucesso na função setup();
+  * Compilar e carregar o sketch na placa ESP32.
+  * E abrir o Monitor Serial (Ctrl+Shift+M) e verificar se a mensagem é exibida corretamente.
+
+### **Tiago Dos Santos de Souza**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
 
 
-### **Thiago Pereira Lopes Chaves**
+### **Rayron da Costa Magalhães**
 
-* _**[7 - EditList Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/7-%E2%80%90-EditList-Composable)**_: 
-  * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
-* _**[6.2 - List Navegação](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/6.2-%E2%80%90-List-Navega%C3%A7%C3%A3o)**_: 
-  * Adicione as entradas correspondentes para a tela List no NavHost.
-  * Adicione o objeto que representa o destino para List na estrutura Screen (AppState)
-  * Adicione a função de navegação para o destino List (AppState)
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
 
-### **William dos Santos Gomes**
 
-* _**7.1 - EditList Navegação**_: 
-  * Adicionar as entradas correspondentes na EditList do NavHost;
-  * Criar objeto que represente o destino do EditList na estrutura Screen;
-  * Criar função de navegação para o EditList;
-  * Criar botão Add + na EditList para adicionar uma novza senha, junto da mensagem "Adicionando nova senha"; 
-  * Criar item em List que chame o EditList com a mensagem "Editar senha"
+### **Marcos André Araújo Costa**
 
-* _**5 - List Composable**_: 
-  * Criar Scaffold para montar a estrutura da tela
-  * Usar LazyColumn para exibir a lista
-  * Usar a função AddButton para adicionar no campo floatingActionButton do Scaffold
-  * Criar a função ListItem para exibir cada senha
-.
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
 
-### **Maicon Dequicy de Souza Costa**
-
-* _**6 - Banco de Dados das Senhas**_: 
-  * Criação da tabela "passwords"
-  * Criação do DAO-Password
-  * Criação do Model Password
-  * Estruturação do repository DBStore e passagem dele como parâmetro do ListViewModel
-  * Estruturação do DIDataModule 
-
-* _**6.1 - List ViewModel**_: 
-  * Preenchimento da Classe ListViewModel e chamadas dos métodos de obtenção de dados do banco local.
-  * Atribuição do estado local utilizando o listViewState.
-
-### **Desenvolvedor 05**
+### **Poliana Cavalcante Tomé**
 
 * _**Task 01**_: descriçao 01.
 * _**Task 02**_: descriçao 02.
