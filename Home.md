@@ -64,8 +64,8 @@ O firmware deve responder corretamente a todos os comandos via Serial e enviar a
 Software tradutor ou de interface de comunicação entre o sistema operacional e a placa ESP32 (hardware). Suas funcionalidaddes são:
 * Identificar o Dispositivo conectando o SmartLamp por meio da VendorID e ProductID;
 * Possibilitar o sue carregamento e verificação de atividade;
-* Escrever no dispositivo, placa EPS32;
-* Ler do dispositivo, placa EPS32;
+* Escrever no dispositivo, placa ESP32;
+* Ler do dispositivo, placa ESP32;
 
 **`Objetivo`**:
 * O driver **`probe_2025.ko`** deve ser carregado sem erros, e as mensagens "SmartLamp: Dispositivo conectado", "SmartLamp: Configurando a porta serial..." e "SmartLamp: Baud rate configurado para 9600" devem aparecer no dmesg.
