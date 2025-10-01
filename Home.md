@@ -1,4 +1,4 @@
-# **DevTitans Hands-on (![Ícone do Android](https://img.icons8.com/material-sharp/24/android-os.png) Android App)**
+# **DevTitans Hands-on IoT (![Ícone do IoT](https://img.icons8.com/external-solidglyph-m-oki-orlando/32/external-iot-web-services-solid-solidglyph-m-oki-orlando.png) Desenvolvimento de Driver e Firmware)**
 
 ---
 
@@ -6,18 +6,31 @@
 
 > [Introdução](#Introdução)
 
-> [PlainText App](#plaintext-app)
+> [Firmware](#Firmware)
+
+> [Driver](#Driver)
 
 > [Desenvolvedores](#desenvolvedores)
 
 ---
 
 ## Introdução
-Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. O projeto consite no desenvolvimento em Kotlin + Jetpack Compose do App PlainText para o `Android OS Mobile` aplicando na implementação a arquitetura MVVM - Model, View, ViewModel.
+Repositório para o trabalho prático (hands-on) de Desenvolvimento em Internet das Coisas (IoT). O projeto compreende no desenvolvimento de habilidades em programação de microcontroladores interligando hardware com software. Para tais fins, é realizado inicialmente uma ambientação para o manuseio e desenvolvimento sobre a placa ESP32 usando a plataforma arduino por meio de pequenos projetos iniciais: **Teste de Conexão da Placa (Hello World)**,  **Teste do LED** e **Teste do LDR**. O projeto principal implicar em criar uma solução completa de hardware e software que integra um dispositivo ESP32 com um sistema Linux, tendo como objetivo, desenvolver um driver e firmware que **implemente um protocolo de comunicação Serial**.
 
 ---
 
-## <a id="plaintext-app"></a>![](https://img.icons8.com/metro/26/android.png) PlainText App
+## <a id="Firmware"></a>![](https://img.icons8.com/external-solidglyph-m-oki-orlando/32/external-firmware-mobile-app-development-solid-solidglyph-m-oki-orlando.png) Firmware
+
+É um App de gerenciamento de senha. Ele é composto por 4 Telas:
+
+1. **Login Screen Composable**: Tela de Credenciamento de acesso.
+2. **Preferencias ViewModel**: Tela de Preferência e Configuração do App.
+3. **List Composable**: Tela para exibir uma lista de senhas cadastradas pelo usuário.
+4. **EditList Composable**: Tela para o cadastro de senhas.
+
+---
+
+## <a id="Driver"></a>![](https://img.icons8.com/ios-filled/32/arduino-uno-board.png) Driver
 
 É um App de gerenciamento de senha. Ele é composto por 4 Telas:
 
