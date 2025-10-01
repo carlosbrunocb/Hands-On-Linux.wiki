@@ -93,6 +93,19 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Compilar e carregar o sketch na placa ESP32.
   * E abrir o Monitor Serial (Ctrl+Shift+M) e verificar se a mensagem é exibida corretamente.
 
+* [Tarefa 1.2](): Teste do LED 
+  * Montar o Circuito no protoboard;
+    * Conectar um pino GPIO de saída ao resistor.
+    * Conectar o outro lado do resistor ao terminal longo (anodo) do LED.
+    * Conectar o terminal curto (catodo) do LED ao pino GND da placa.
+  * Escrever o Código "Blink". 
+    * Criar um sketch que configure o pino do LED como OUTPUT no setup().
+    * Na função loop(), usar digitalWrite() para ligar o LED com delay de 2 segundos, então, desliguar o LED e espersr mais 2 segundos.
+  * Carregar e Testar. 
+    * Carreguar o código na placa e observar se o LED pisca em intervalos de 2 segundos.
+  * Finalizar em Estado Desligado. 
+    * Codificar de formar que após piscar algumas vezes, o LED permaneça desligado. Isso é importante para a tarefa de escrita do driver.
+
 ### **Tiago Dos Santos de Souza**
 
 * _**Task 01**_: descriçao 01.
