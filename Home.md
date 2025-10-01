@@ -1,0 +1,107 @@
+# **DevTitans Hands-on (![Ícone do Android](https://img.icons8.com/material-sharp/24/android-os.png) Android App)**
+
+---
+
+## ![](https://img.icons8.com/tiny-glyph/16/list.png) índice de conteúdos
+
+> [Introdução](#Introdução)
+
+> [PlainText App](#plaintext-app)
+
+> [Desenvolvedores](#desenvolvedores)
+
+---
+
+## Introdução
+Repositório para o trabalho prático de Desenvolvimento na Plataforma Android. O projeto consite no desenvolvimento em Kotlin + Jetpack Compose do App PlainText para o `Android OS Mobile` aplicando na implementação a arquitetura MVVM - Model, View, ViewModel.
+
+---
+
+## <a id="plaintext-app"></a>![](https://img.icons8.com/metro/26/android.png) PlainText App
+
+É um App de gerenciamento de senha. Ele é composto por 4 Telas:
+
+1. **Login Screen Composable**: Tela de Credenciamento de acesso.
+2. **Preferencias ViewModel**: Tela de Preferência e Configuração do App.
+3. **List Composable**: Tela para exibir uma lista de senhas cadastradas pelo usuário.
+4. **EditList Composable**: Tela para o cadastro de senhas.
+
+---
+
+## <a id="desenvolvedores">![](https://img.icons8.com/ios-glyphs/24/conference--v1.png)  Desenvolvedores
+Equipe de desenvolvedores, suas resposabilidades e contribuições.
+
+
+<img width="64" height="64" src="https://img.icons8.com/color/64/badge.png" alt="badge"/>
+
+### **Carlos Bruno Oliveira Lopes**
+
+* _**[2.1 ‐ Login Screen Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/2.1-%E2%80%90-Login-Screen-Composable)**_: Criar a função composable da tela de login.
+  * Definir o layout do conteudo principal usando Column e Rows
+  * Definir um preview para Tela de Login
+* _**[2.2 - LoginScreen ViewModel](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/2.2-%E2%80%90-LoginScreen-ViewModel)**_: Criar um viewModel que salve os estados da LoginScreen.
+  * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
+  * Definir funções na viewModel que alteram os estados
+* _**[3.1 - Preferencias ViewModel](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.1-%E2%80%90-Preferencias-ViewModel)**_: Completar a implementação do viewModel que salve os estados de Preferences.
+  * Criar um data class que representa o estado da view e todos seus estados para as entradas de texto e botões
+  * Definir funções na viewModel que alteram os estados permitindo salvar os valores atuais de senha e altera-los
+* _**[3.2 - Preferencias Navegação](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.2-%E2%80%90-Preferencias-Navega%C3%A7%C3%A3o)**_: Ajustar a grafo de navegação do NavHost para acessar a tela de Configurações (Preferências).
+  * Adicionar as entradas correspondentes para a tela de Preferences no NavHost;  
+  * Adicionar o objeto que representa o destino para Preferences na estrutura Screen (AppState);
+  * Adicionar a função de navegação para o destino Preferences (AppState).
+* _**[3.3 - Preferencias Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/3.3-%E2%80%90-Preferencias-Composable)**_: Completar o composable com as chamadas ao viewModel para alterar login, senha e o switch preencha.
+* _**[4 - Autenticação]()**_: Adicionar o recurso de login na Tela login e realizar a chamada da Tela Lista por meio da funções de navegação de telas.
+  * Criar uma função no ViewModel que verifica as credenciais no momento que o botão "Enviar" é apertado
+  * Exibir um Toast com a mensagem "Login/Senha invalidos" caso as credenciais não estejam certas
+  * Chamar a função de navegação para a tela "List" caso as credenciais estejam certas
+* _**5 - List Composable**_:  Suporte na implmentação da View List.
+
+### **Thiago Pereira Lopes Chaves**
+
+* _**[7 - EditList Composable](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/7-%E2%80%90-EditList-Composable)**_: 
+  * Crie a tela que recebe os dados para editar uma senha ou inserir uma nova
+* _**[6.2 - List Navegação](https://github.com/ThiagoChaves517/DevTITANS-Hands-On-Android/wiki/6.2-%E2%80%90-List-Navega%C3%A7%C3%A3o)**_: 
+  * Adicione as entradas correspondentes para a tela List no NavHost.
+  * Adicione o objeto que representa o destino para List na estrutura Screen (AppState)
+  * Adicione a função de navegação para o destino List (AppState)
+
+### **William dos Santos Gomes**
+
+* _**7.1 - EditList Navegação**_: 
+  * Adicionar as entradas correspondentes na EditList do NavHost;
+  * Criar objeto que represente o destino do EditList na estrutura Screen;
+  * Criar função de navegação para o EditList;
+  * Criar botão Add + na EditList para adicionar uma novza senha, junto da mensagem "Adicionando nova senha"; 
+  * Criar item em List que chame o EditList com a mensagem "Editar senha"
+
+* _**5 - List Composable**_: 
+  * Criar Scaffold para montar a estrutura da tela
+  * Usar LazyColumn para exibir a lista
+  * Usar a função AddButton para adicionar no campo floatingActionButton do Scaffold
+  * Criar a função ListItem para exibir cada senha
+.
+
+### **Maicon Dequicy de Souza Costa**
+
+* _**6 - Banco de Dados das Senhas**_: 
+  * Criação da tabela "passwords"
+  * Criação do DAO-Password
+  * Criação do Model Password
+  * Estruturação do repository DBStore e passagem dele como parâmetro do ListViewModel
+  * Estruturação do DIDataModule 
+
+* _**6.1 - List ViewModel**_: 
+  * Preenchimento da Classe ListViewModel e chamadas dos métodos de obtenção de dados do banco local.
+  * Atribuição do estado local utilizando o listViewState.
+
+### **Desenvolvedor 05**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
+
+### **Desenvolvedor 06**
+
+* _**Task 01**_: descriçao 01.
+* _**Task 02**_: descriçao 02.
+---
+
