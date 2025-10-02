@@ -113,3 +113,6 @@ int ldrGetValue() {
   // Atribua o valor para a variável ldrMax e utilize esse valor para a normalização
 }
 ```
+
+## Simulação no WOKWI
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/0cc60b5f-1df5-4166-9d45-a2a9d0bc16e6" />
