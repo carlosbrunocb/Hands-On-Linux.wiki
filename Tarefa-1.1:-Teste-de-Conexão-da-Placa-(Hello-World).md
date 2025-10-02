@@ -19,7 +19,7 @@
 
 Vá em <strong><code>Tool &rarr; Board</code></strong> clique em **`Boards Manager`**. Em seguinda, no campo de pesquisa escreva ESP32 e clique em instalar esp32 como ilustrado na figura abaixo.
 
-<img width="1028" alt="image" src="https://github.com/user-attachments/assets/d25a03a2-ab3e-4ce9-8cfd-4d414478b3ad" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/d25a03a2-ab3e-4ce9-8cfd-4d414478b3ad" />
 
 Para finalizar a configuração de compilação de placa do ambiente, vá novamente em <strong><code>Tool &rarr; Board &rarr; esp32 </code></strong> e selecione **`ESP32 Dev Module`**.
 
@@ -106,8 +106,15 @@ int ldrGetValue() {
   // faça testes para encontrar o valor maximo do ldr (exemplo: aponte a lanterna do celular para o sensor)
   // Atribua o valor para a variável ldrMax e utilize esse valor para a normalização
 }
-
 ```
+
+## Simulação no WOKWI
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/71a2c305-9a94-4ae8-8581-934768a361ff" />
+
+## Simulação na placa física ESP32 (DEPLOYMENT)
+
+** Tiago ou Rayron por favor descrever essa parte e adicionar uma imagem da prototipação usando a placa**
+
 
 
 
