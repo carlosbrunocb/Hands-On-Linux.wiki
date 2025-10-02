@@ -32,7 +32,18 @@ Para isso, abra um terminal e insirar esse comando: **`sudo usermod -a -G dialou
 ### 3. **Remover restruições do módulo do kernel (driver) `cp210x`**
 O **`cp210x`** é o nome do módulo do kernel do Linux que fornece o driver para as pontes USB para UART (Serial) da Silicon Labs CP210x. E, muitos modelos de placas ESP32 DevKit, bem como outros microcontroladores e adaptadores, utilizam chips da série CP210x (como o CP2102) para gerenciar a comunicação USB com a porta serial. No entanto, para alguns sistemas Linux esse módulo pode estar na lista negra (blacklist) implicando o não carregamento automático do driver no sistema. Dessa forma, se o módulo **`cp210x`** estiver na blacklist:
 * Quando a placa ESP32 (que usa um chip CP210x) for conectada via **usb**, o kernel do Linux reconhece o dispositivo USB (use o comando **`lsusb`** para averiguar o reconhecimento do módulo Silicon Labs CP210x). No entanto, ele não carregará o driver cp210x correspondente.
-* Sem o driver ativo, o kernel não consegue criar o dispositivo de porta serial virtual (/dev/ttyUSB0, /dev/ttyUSB1, etc.) que o IDE do Arduino precisa para se comunicar com o ESP32.
+* Sem o driver ativo, o kernel não consegue criar o dispositivo de porta serial virtual (`/dev/ttyUSB0`, `/dev/ttyUSB1`, etc.) que o IDE do Arduino precisa para se comunicar com o ESP32. 
+<br>
+
+**Solucionando o problema pela removendo da restrição na Blacklist** 
+
+Abra o arquivo **`/etc/modprobe.d/blacklist.conf`** ou **`/etc/modprobe.d/nome_do_arquivo.conf`** com um editor de texto, e localize a linha
+
+**`blacklist cp210x`**
+
+e comente-a, como ilustrado a seguir: **`# blacklist cp210x`**. Por fim, salve o arquivo e feche o editor.
+
+
 
 
 
