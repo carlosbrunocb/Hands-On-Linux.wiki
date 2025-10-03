@@ -106,6 +106,8 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
   * Finalizar em Estado Desligado. 
     * Codificar de formar que após piscar algumas vezes, o LED permaneça desligado. Isso é importante para a tarefa de escrita do driver.
 
+* [Tarefa 1.3](): Teste do LDR
+
 ### **Tiago Dos Santos de Souza**
 
 * _**Task 01**_: descriçao 01.
