@@ -130,18 +130,29 @@ encontramos procurando pelo Bus 001 Device 005
 O blacklist é usado para impedir que o driver genérico do Linux para o chip CP2102 (o cp210x) seja carregado automaticamente quando o dispositivo (ESP32) é conectado na USB.
 Sem esse bloqueio, o sistema operacional carregaria o driver padrão do kernel (cp210x.ko) antes do nosso driver personalizado (probe_2025.ko), e o dispositivo já ficaria ocupado por ele.
 Assim, o nosso módulo não conseguiria assumir o controle do SmartLamp, e a função usb_probe() nunca seria chamada.
-<img width="1920" height="1080" alt="Screenshot_20251004_114108-1" src="https://github.com/user-attachments/assets/ffd0c2a6-5e29-455a-9635-d648794b1a4e" />
 
-<html><head></head><body>
-Etapa | Descrição | Comando
--- | -- | --
-1. Compilar o driver | Compila o módulo do kernel a partir do arquivo probe_2025.c e gera o arquivo probe_2025.ko. | bash make
-2. Carregar o módulo no kernel | Insere o driver compilado no kernel, tornando-o ativo. | bash sudo insmod probe_2025.ko
-3. Verificar se o módulo está carregado | Lista os módulos atualmente carregados e filtra apenas o nosso driver. | bash lsmod \| grep probe_2025
-4. Visualizar os logs do kernel | Exibe as mensagens geradas pelo driver (como “SmartLamp: Dispositivo conectado”). | bash sudo dmesg -w
-5. Descarregar o módulo | Remove o driver do kernel, liberando o dispositivo USB para recarregar o módulo. | bash sudo rmmod probe_2025
+<img width="534" height="145" alt="Screenshot_20251004_115911-1" src="https://github.com/user-attachments/assets/b9edc130-3f3a-4b88-a5da-8057bcff70bd" />
 
-</body></html>
+comandos utilizados para compilar, carregar e descarregar o driver
+1. Compilar o driver 
+Compila o módulo do kernel a partir do arquivo probe_2025.c e gera o arquivo probe_2025.ko.
+comando : bash make
+
+2. Carregar o módulo no kernel
+Insere o driver compilado no kernel, tornando-o ativo.
+bash sudo insmod probe_2025.ko
+
+3. Verificar se o módulo está carregado
+Lista os módulos atualmente carregados e filtra apenas o nosso driver.
+bash lsmod | grep probe_2025
+
+4. Visualizar os logs do kernel 
+Exibe as mensagens geradas pelo driver (como “SmartLamp: Dispositivo conectado”).
+bash sudo dmesg -w
+
+5. Descarregar o módulo
+Remove o driver do kernel, liberando o dispositivo USB para recarregar o módulo.
+bash sudo rmmod probe_2025
 
 * _**Task 02**_: descriçao 02.
 
