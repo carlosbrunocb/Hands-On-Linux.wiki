@@ -17,6 +17,11 @@
 - [X] Implementar Envio Periódico: Use millis() para controlar o tempo e enviar RES GET_LDR Z a cada 2 segundos automaticamente, independente de comandos recebidos.
 - [X] Testar com Monitor Serial. Use o Monitor Serial da Arduino IDE para enviar comandos e verificar as respostas.
 
+**Responsáveis e Contribuições**
+
+- **`Carlos Bruno e Rayron`** :: Implementação do código, simulação wokwi e relatório.
+- **`Rayron, Tiago e Poliana`** :: Montagem da prototipação e simulação física.
+
 ## Protocolo de Comunicação SmartLamp
 O protocolo da comunicação SmartLamp é o protocolo implementado para o software de comunicação do firmware a ser executado no ESP32 para comunicar-se via usb com o driver de controle no Linux. Ele utiliza a comunicação serial via USB para receber comandos e enviar respostas, sendo que, todos os comandos e respostas na aplicação devem terminar com '\n' (caractere de nova linha).
 **Comandos Válidos (recebidos via Serial)**:
