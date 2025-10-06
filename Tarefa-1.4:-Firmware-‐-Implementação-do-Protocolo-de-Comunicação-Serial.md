@@ -212,5 +212,5 @@ void processCommand(String cmd) {
 
 ## Simulação no WOKWI
 Execução do código do firmware na plataforma wokwi, simulador virtual da placa ESP32, para avereguiação do enviar de mensagem do valor normalizado de leitura do sensor LDR.
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/826b8ada-4cf7-48ca-bf69-aaed9433e2e6" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/c3732445-e7a7-4679-a0e9-9521aacdb4a6" />
 
