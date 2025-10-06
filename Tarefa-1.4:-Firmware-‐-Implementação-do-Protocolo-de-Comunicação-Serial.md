@@ -18,7 +18,7 @@
 - [X] Testar com Monitor Serial. Use o Monitor Serial da Arduino IDE para enviar comandos e verificar as respostas.
 
 ## Protocolo de Comunicação SmartLamp
-O protocolo da comunicação SmartLamp é o protocolo implementado para o software de comunicação do firmware a ser executado no ESP32 para comunicar-se via usb com o driver de controle no Linux. Ele utiliza a comunicação serial via USB para receber comandos e enviar respostas, sendo que, todos os comandos e respostas na aplicação devem terminar com '\n' (caractere de nova linha). <br>
+O protocolo da comunicação SmartLamp é o protocolo implementado para o software de comunicação do firmware a ser executado no ESP32 para comunicar-se via usb com o driver de controle no Linux. Ele utiliza a comunicação serial via USB para receber comandos e enviar respostas, sendo que, todos os comandos e respostas na aplicação devem terminar com '\n' (caractere de nova linha).
 **Comandos Válidos (recebidos via Serial)**:
 
 ```
@@ -51,5 +51,4 @@ RES GET_THRESHOLD H - Resposta ao comando GET_THRESHOLD, onde H é o valor atual
 ERR Unknown command. - Comando inválido ou não reconhecido.
 ```
 
-
-Software que incorporado a placa ESP32 para fornecer o controle em baixo nível de comunicação serial via USB com o Driver no Linux. Para o projeto será aplicado o protocolo da comunicação SmartLamp que utiliza comunicação serial via USB para receber comandos e enviar respostas, sendo que, todos os comandos e respostas devem terminar com '\n' (caractere de nova linha).
+**Funcionalidade de Envio Periódico**: A cada 2 segundos, o firmware deve enviar automaticamente a mensagem RES GET_LDR Z via Serial, onde Z é o valor atual do LDR normalizado. Isso permite que o driver monitore continuamente o estado do sensor.
