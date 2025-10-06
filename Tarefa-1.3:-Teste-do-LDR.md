@@ -120,9 +120,12 @@ int ldrGetValue() {
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0cc60b5f-1df5-4166-9d45-a2a9d0bc16e6" />
 
 ## Prototipagem Física e Simulação na placa física ESP32 (DEPLOYMENT)
+### Prototipação e Simulação
 A imagem abaixo demonstra a prototipação do circuito gerado usando a placa ESP32, sensor LDR e o LED.
 
 <img width="964" alt="image" src="https://github.com/user-attachments/assets/c63ca1e3-a538-4002-856a-6178d4e846b9" />
 
+### Monitor Serial
 Imagem do Monitor Serial do Arduino IDE que exibi os valores capturados pelo sensor de lux (intensidade de luz) do LDR
+
 <img width="1681" alt="image" src="https://github.com/user-attachments/assets/ba577880-4860-492c-bd79-c3feb9ba7b1b" />
