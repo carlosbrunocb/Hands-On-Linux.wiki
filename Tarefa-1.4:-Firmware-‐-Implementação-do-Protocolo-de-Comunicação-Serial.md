@@ -55,10 +55,10 @@ ERR Unknown command. - Comando inválido ou não reconhecido.
 
 ## Código (Firmware)
 ```cpp
-// ===============================
+// ==========================================
 // SmartLamp - Versão Completa (ESP32)
 // Implementa todos os comandos do protocolo
-// ===============================
+// ==========================================
 
 // --- Definições de pinos e constantes ---
 #define LDR_PIN 34          // GPIO34 no ESP32 (entrada ADC)
