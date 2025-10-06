@@ -26,10 +26,6 @@
 Imagem do esquema de configuração do circuito para prototipação usando a placa ESP32 e o sensor LDR. Na prototipagem é utilizado o pino 34 (GPIO 34, _General Purpose Input/Output_ - Entrada/Saída de Propósito Geral). A alimentação de **`3.3V`** no pino **3V3** é usado para alimentar o sensor pela ligação VCC. O circuito é fechado pela ligação GND do ESP32 intermediada pelo resistor de 10kΩ com o pino GND do sensor LDR.
 <img width="892" alt="image" src="https://github.com/user-attachments/assets/8ac9c4a4-b3eb-4154-a587-481b707fd3a3" />
 
-## Prototipagem Física
-A imagem abaixo demonstra a prototipação do circuito gerado usando a placa ESP32, sensor LDR e o LED.
-<img width="964" alt="image" src="https://github.com/user-attachments/assets/c63ca1e3-a538-4002-856a-6178d4e846b9" />
-
 ## Código (LED Blinking)
 ```cpp
 #define LED_BLINKS_CYCLES 10 // Ciclo de vezes que o LED vai piscar
@@ -123,6 +119,10 @@ int ldrGetValue() {
 ## Simulação no WOKWI
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0cc60b5f-1df5-4166-9d45-a2a9d0bc16e6" />
 
-## Simulação Física
+## Prototipagem Física e Simulação na placa física ESP32 (DEPLOYMENT)
+A imagem abaixo demonstra a prototipação do circuito gerado usando a placa ESP32, sensor LDR e o LED.
+
+<img width="964" alt="image" src="https://github.com/user-attachments/assets/c63ca1e3-a538-4002-856a-6178d4e846b9" />
+
 Imagem do Monitor Serial do Arduino IDE que exibi os valores capturados pelo sensor de lux (intensidade de luz) do LDR
 <img width="1681" alt="image" src="https://github.com/user-attachments/assets/ba577880-4860-492c-bd79-c3feb9ba7b1b" />
