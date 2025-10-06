@@ -54,6 +54,7 @@ ERR Unknown command. - Comando inválido ou não reconhecido.
 **Funcionalidade de Envio Periódico**: A cada 2 segundos, o firmware deve enviar automaticamente a mensagem RES GET_LDR Z via Serial, onde Z é o valor atual do LDR normalizado. Isso permite que o driver monitore continuamente o estado do sensor.
 
 ## Código (Firmware)
+Código do firmware que implementa todos os comandos e respostas esparado para comunicação com driver por meio do proto
 ```cpp
 // ==========================================
 // SmartLamp - Versão Completa (ESP32)
