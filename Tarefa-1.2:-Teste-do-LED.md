@@ -29,9 +29,9 @@ Imagem do esquema de configuração do circuito para prototipação usando a pla
 * **`PWM -  Pulse Width Modulation (Modulação por Largura de Pulso)`**: permite controlar o brilho do LED (dimming) ou a velocidade de motores.
 <img width="868" alt="image" src="https://github.com/user-attachments/assets/a903b846-8ba0-48ba-82a6-301025c79d10" />
 
-## Prototipagem Física
-
-**Tiago ou Rayron por favor descrever essa parte e adicionar uma imagem da prototipação usando a placa**
+## Prototipagem e Simulação Física
+Imagem do circuito prototipado rodando a simulação do LED Blinking
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/d3bf48c9-405c-44c1-984c-0ccee79dd3f9" />
 
 ## Código (LED Blinking)
 
