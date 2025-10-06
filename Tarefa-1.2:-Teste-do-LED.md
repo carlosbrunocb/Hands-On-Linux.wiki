@@ -29,10 +29,6 @@ Imagem do esquema de configuração do circuito para prototipação usando a pla
 * **`PWM -  Pulse Width Modulation (Modulação por Largura de Pulso)`**: permite controlar o brilho do LED (dimming) ou a velocidade de motores.
 <img width="868" alt="image" src="https://github.com/user-attachments/assets/a903b846-8ba0-48ba-82a6-301025c79d10" />
 
-## Prototipagem e Simulação Física
-Imagem do circuito prototipado rodando a simulação do LED Blinking
-<img width="512" alt="image" src="https://github.com/user-attachments/assets/d3bf48c9-405c-44c1-984c-0ccee79dd3f9" />
-
 ## Código (LED Blinking)
 
 ```cpp
@@ -113,4 +109,8 @@ int ldrGetValue() {
 
 ## Simulação no WOKWI
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/9ed5bb2e-de64-4dc4-9cfe-040404b0c3e5" />
+
+## Prototipagem e Simulação na placa física ESP32 (DEPLOYMENT)
+Imagem do circuito prototipado rodando a simulação do LED Blinking
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/d3bf48c9-405c-44c1-984c-0ccee79dd3f9" />
 
