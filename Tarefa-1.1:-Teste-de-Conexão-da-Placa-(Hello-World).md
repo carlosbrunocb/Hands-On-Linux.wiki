@@ -14,6 +14,11 @@
 - [X] Compilar e carregar o sketch para a placa.
 - [X] Abrir o Monitor Serial (Ctrl+Shift+M) e verificar se a mensagem é exibida corretamente.
 
+**Responsáveis e Contribuições**
+
+- **`Carlos Bruno`** :: Implementação do código, simulação wokwi e relatório.
+- **`Carlos Bruno, Tiago e Rayron`** :: Montagem da prototipação e simulação física.
+
 ## Configurações do Ambiente
 ### 1. **Instalação e seleção do modelo de ESP32 no Arduino IDE** 
 
