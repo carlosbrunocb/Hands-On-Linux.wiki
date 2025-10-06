@@ -13,6 +13,11 @@
 - [X] Adicionar no código as instruções de que, após piscar algumas vezes, o LED permaneça desligado.
 - [X] Carregar e Testar: Carregue o código na placa e observe se o LED pisca em intervalos de 2 segundos por um pré-derteminado número de ciclos.
 
+**Responsáveis e Contribuições**
+
+- **`Carlos Bruno`** :: Implementação do código, simulação wokwi e relatório.
+- **`Carlos Bruno, Tiago e Rayron`** :: Montagem da prototipação e simulação física.
+
 ## Configurações do Circuito para teste na placa
 ### Pinangem (PINOUT) da placa EPS32
 Imagem da placa EPS32 modelo **NodeMCU-32S** com os PINOUT para prototipação.
