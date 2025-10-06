@@ -116,3 +116,7 @@ int ldrGetValue() {
 
 ## Simulação no WOKWI
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0cc60b5f-1df5-4166-9d45-a2a9d0bc16e6" />
+
+## Simulação no Física
+Imagem do Monitor Serial do Arudino IDE que exibi os valores capturados pelo sensor de lux (intensidade de luz) do LDR
+<img width="1681" alt="image" src="https://github.com/user-attachments/assets/ba577880-4860-492c-bd79-c3feb9ba7b1b" />
