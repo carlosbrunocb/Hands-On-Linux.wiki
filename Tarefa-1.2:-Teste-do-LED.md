@@ -111,6 +111,8 @@ int ldrGetValue() {
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/9ed5bb2e-de64-4dc4-9cfe-040404b0c3e5" />
 
 ## Prototipagem e Simulação na placa física ESP32 (DEPLOYMENT)
-Imagem do circuito prototipado rodando a simulação do LED Blinking
+Imagem do circuito prototipado rodando a simulação do **LED Blinking**.
+
 <img width="512" alt="image" src="https://github.com/user-attachments/assets/d3bf48c9-405c-44c1-984c-0ccee79dd3f9" />
+
 
