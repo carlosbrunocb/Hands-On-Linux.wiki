@@ -167,4 +167,6 @@ static int usb_write_serial(char *cmd, int param)
 }
 ```
 
+## Prototipagem Física e Simulação na placa física ESP32 (DEPLOYMENT)
+
 
