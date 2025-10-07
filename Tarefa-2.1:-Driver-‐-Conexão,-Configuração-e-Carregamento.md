@@ -30,6 +30,19 @@ Identificado o módulo, execute o comando **`lsusb -v`** para encontrar `VendorI
 <code>  idProduct          0xea60 CP210x UART Bridge</code>
 
 ## Edição da Blacklist
+O **`cp210x`** é o nome do módulo do kernel do Linux que fornece o driver para as pontes USB para UART (Serial) da Silicon Labs CP210x. E, muitos modelos de placas ESP32 DevKit, bem como outros microcontroladores e adaptadores, utilizam chips da série CP210x (como o CP2102) para gerenciar a comunicação USB com a porta serial. Quando a placa ESP32 (que usa um chip CP210x) for conectada via **usb**, o kernel do Linux reconhece o dispositivo USB (use o comando **`lsusb`** para averiguar o reconhecimento do módulo Silicon Labs CP210x) carregando automaticamente o driver genérico do Linux para o chip CP2102 (o cp210x) criando o dispositivo de porta serial virtual (`/dev/ttyUSB0`, `/dev/ttyUSB1`, etc.) necessário para se comunicar com o ESP32. 
+
+
+<br>
+
+**Solucionando o problema pela removendo da restrição na Blacklist** 
+
+Abra o arquivo **`/etc/modprobe.d/blacklist.conf`** ou **`/etc/modprobe.d/nome_do_arquivo.conf`** com um editor de texto, e localize a linha
+
+**`blacklist cp210x`**
+
+e comente-a, como ilustrado a seguir: **`# blacklist cp210x`**. Por fim, salve o arquivo e feche o editor.
+
 
 O blacklist é usado para impedir que o driver genérico do Linux para o chip CP2102 (o cp210x) seja carregado automaticamente quando o dispositivo (ESP32) é conectado na USB.
 Sem esse bloqueio, o sistema operacional carregaria o driver padrão do kernel (cp210x.ko) antes do nosso driver personalizado (probe_2025.ko), e o dispositivo já ficaria ocupado por ele.
