@@ -114,10 +114,14 @@ int ldrGetValue() {
 ```
 
 ## Simulação no WOKWI
+
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/71a2c305-9a94-4ae8-8581-934768a361ff" />
 
-## Simulação na placa física ESP32 (DEPLOYMENT)
+## Prototipagem e Simulação na placa física ESP32 (DEPLOYMENT)
+Imagem da configuração da placa ESP32 prototipada.
+
 Imagem que ilustra a placa ESP32 enviando pela porta serial usb uma messagem que é exibida no Serial Monitor.
+
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/8ca8b821-07ce-4c4d-9679-376abed48803" />
 
 
