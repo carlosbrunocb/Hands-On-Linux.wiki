@@ -53,7 +53,7 @@ Carregar o driver compilado no kernel, tornando-o ativo, usando o comando <br>
 Listar os módulos atualmente carregados e filtrando pelo o driver que foi carregado. <br>
 **`bash lsmod | grep probe_2025`**
 
-4. **Visualizando os logs do kernel ** <br>
+4. **Visualizando os logs do kernel** <br>
 Exibir as mensagens geradas pelo driver (como “SmartLamp: Dispositivo conectado”). <br>
 **`bash sudo dmesg -w`**
 
