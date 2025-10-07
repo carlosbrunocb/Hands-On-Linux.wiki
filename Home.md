@@ -85,6 +85,7 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 <img width="64" height="64" src="https://img.icons8.com/color/64/badge.png" alt="badge"/>
 
 ### **Carlos Bruno Oliveira Lopes**
+* Engenheiro de computação, Mestre em Ciência da Computação. Doutorando em Informática.
 
 ### **Tiago Dos Santos de Souza**
 
@@ -92,19 +93,9 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Marcos André Araújo Costa**
 
-* _**Task 01**_: descriçao 01.
-* _**Task 02**_: descriçao 02.
-
 ### **Poliana Cavalcante Tomé**
 
-* _**Task 01**_: descriçao 01.
-* _**Task 02**_: descriçao 02.
-
 ### **Rafael Oliveira Moreira**
-
-* _**Task 01**_: descriçao 01.
-* _**Task 02**_: descriçao 02.
-
 
 ### **Desenvolvedor**
 
