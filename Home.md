@@ -97,9 +97,5 @@ Equipe de desenvolvedores, suas resposabilidades e contribuições.
 
 ### **Rafael Oliveira Moreira**
 
-### **Desenvolvedor**
-
-* _**Task 01**_: descriçao 01.
-* _**Task 02**_: descriçao 02.
 ---
 
