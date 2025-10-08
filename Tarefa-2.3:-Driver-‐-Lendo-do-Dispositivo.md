@@ -1,3 +1,39 @@
+<img width="96" height="96" src="https://img.icons8.com/fluency/96/report-file.png" alt="report-file"/>
+
+# Relatório de Atividades
+**Pré-requisitos**
+- [X] Tarefa 2.2 - Escrita no Dispositivo, completa e validada.
+- [X] Tarefa 1.4 - Firmware implementado e enviando RES GET_LDR Z automaticamente a cada 2 segundos.
+
+<br>
+
+**Ambientação**
+- [X] Verificar o Firmware antes de iniciar certificando-se de que o ele está rodando no ESP32 e enviando RES GET_LDR Z a cada 2 segundos. Usar o Monitor Serial da Arduino IDE para confirmar.
+- [X] Entender o Código Base. Abra o arquivo serial_read_2025.c e observe:
+  - A função `usb_write_serial` já está implementada (baseada na Tarefa 2.2)
+  - A função `usb_read_serial` está declarada mas não implementada
+  - Existe um buffer `recv_line` para acumular dados recebidos
+  - A variável `recv_size` deve controlar quantos caracteres já foram acumulados.
+- [X] Implementar `usb_read_serial`. Na função `usb_read_serial`:
+  - Implemente um loop que continue lendo até encontrar o caractere '\n'
+  - A cada iteração, use `usb_bulk_msg` com `usb_rcvbulkpipe` para ler dados em `usb_in_buffer`
+  - Copie os dados recebidos para `recv_line`, acumulando byte a byte
+  - Verifique se algum caractere recebido é '\n' para sair do loop
+  - Após receber a linha completa, adicione '\0' ao final
+  - Imprima a linha recebida com printk
+  - Extraia o valor numérico da resposta e retorne-o.
+- [X] Entender a Fragmentação. A mensagem pode chegar em pedaços devendo acumular tudo em `recv_line` e só processar quando receber '\n'. Por exemplo:
+  - 1ª leitura: "RES GE"
+  - 2ª leitura: "T_LDR"
+  - 3ª leitura: " 450\n"
+- [X] Ativar o Teste no `usb_probe`. Na função `usb_probe`, descomente as linhas comentadas. Note que diferente da Tarefa 2.2, aqui NÃO enviamos comando GET_LDR - apenas aguardamos receber as mensagens periódicas do firmware.
+- [X] Compilar e Testar. Execute make para compilar. Carregue o driver com **`sudo insmod serial_read_2025.ko`** e verifique o dmesg.
+
+**Responsáveis e Contribuições**
+
+- **`Carlos Bruno e Tiago`** :: Implementação do código, simulação wokwi e relatório.
+- **`Tiago`** :: Montagem da prototipação e simulação física.
+
 ## Print da execução do driver
 <img width="1234" height="1046" alt="image" src="https://github.com/user-attachments/assets/fe9dce7a-6e25-4698-b9da-4b647b5da37f" />
 
