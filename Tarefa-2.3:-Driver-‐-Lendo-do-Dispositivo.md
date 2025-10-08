@@ -64,7 +64,8 @@ Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mai
 ### Extração do valor numérico da string de resposta 
 Quando toda a mensagem é recebida pela detecção do caractere **`'\n'`** indicando que é o final da mensagem. O **`'\n'`** é substituído por **`'\0'`** que indica o final de string, em seguida, a string resultante é passado para a função sscanf para que o valor numérico seja extraído.
 (ex: extrair 450 de "RES GET_LDR 450\n").
-A explicação do formato sscanf é:
+
+A funcionamento do formato sscanf [instrução: **`sscanf(recv_line, "RES %*s %d", &value)`**]:
 
 - "RES ": Espera e consome a string literal "RES " no início da resposta.
 
