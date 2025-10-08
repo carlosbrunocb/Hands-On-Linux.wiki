@@ -50,14 +50,14 @@ A comunicação de dados em blocos (Bulk Transfer) via porta serial usb não gar
 
 Como ilustrado no exemplo acima, se fosse processado a primeira leitura sozinha, ela seria incompleta e sem sentido. Portanto, o buffer `recv_line` atua como um acumulador, reunindo esses fragmentos até que a mensagem completa possa ser reconhecida e interpretada.
 
-## Descreva como você detecta o final de uma mensagem e por que o caractere '\n' é importante.
-Dado que firmware no ESP32 esta programado para sempre adicionar este caractere ao final de suas respostas, podemos usar o '\n' como mecanismos de detecção de final de uma linha.
+## Mecanismo de averiguação de que a mensagem está completa para leitura
+O firmware implementado no ESP32 possui em sua **regra de negócio** a lógica em que **todos os comandos e respostas devem terminar com `'\n'`**. Essa característica permite ser usado como mecanismos de detecção de final de uma linha. 
 
-Mecanismo de Detecção: Na função usb_read_serial, após acumular novos dados, a linha p = strchr(recv_line, '\n'); procura por esse caractere no buffer.
+**Mecanismo de Detecção**: Na função `usb_read_serial`, após acumular novos dados, a instrução **`p = strchr(recv_line, '\n')`**; procura por esse caractere no buffer.
 
-Se o \n for encontrado (p != NULL), significa que todos os fragmentos da mensagem foram recebidos, e o processamento (extração do valor numérico) pode ser realizado.
+Se o **`\n`** for encontrado (`p != NULL`), significa que todos os fragmentos da mensagem foram recebidos, e o processamento (extração do valor numérico) pode ser realizado.
 
-Se não for encontrado, o loop continua chamando usb_bulk_msg para receber mais dados e acumular no recv_line.
+Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mais dados e acumular no `recv_line`.
 
 ## Inclua o trecho de código completo da função usb_read_serial implementada.
 
