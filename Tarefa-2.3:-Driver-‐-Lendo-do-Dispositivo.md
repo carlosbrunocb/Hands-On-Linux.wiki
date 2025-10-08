@@ -38,19 +38,17 @@
 Imagem com ilustração de execução do driver para a placa ESP32
 <img width="2050" alt="image" src="https://github.com/user-attachments/assets/843fb4e2-6318-4763-b5e7-b01bdd35a388" />
 
-<img width="1234" height="1046" alt="image" src="https://github.com/user-attachments/assets/fe9dce7a-6e25-4698-b9da-4b647b5da37f" />
+<img width="1234" alt="image" src="https://github.com/user-attachments/assets/fe9dce7a-6e25-4698-b9da-4b647b5da37f" />
 
-## Explique por que é necessário usar um buffer (recv_line) para acumular dados e não processar cada leitura individualmente.
+## Buffer `recv_line` (acumulador de dados) 
+A comunicação de dados em blocos (Bulk Transfer) via porta serial usb não garante que o envio completo da mensagem pelo ESP32 será entregue em uma única leitura. A mensagem pode ser fragmentada em diferentes blocos de dados de transferência a serem enviados separadamentes, o que ocasiona, a necessidade de um buffer para receber todos fragmentos até que toda a mensagem seja recebida.
 
-É necessário acumular os dados lidos em um buffer (como o recv_line) e não processar cada leitura individualmente devido à natureza da comunicação de dados em bloco (Bulk Transfer) da USB. A comunicação serial USB (via usb_bulk_msg) não garante que uma mensagem completa enviada pelo ESP32 (ex: "RES GET_LDR 450\n") será entregue em uma única leitura. O driver do sistema operacional, ou mesmo o hardware USB, pode fragmentar (dividir) a mensagem em blocos menores.
+**Exemplo**: A mensagem completa pode chegar em duas leituras:
 
-Exemplo: A mensagem completa pode chegar em duas leituras:
+  - Primeira leitura: `"RES GET_LDR "`
+  - Segunda leitura: `"450\n"`
 
-Primeira leitura: "RES GET_LDR "
-
-Segunda leitura: "450\n"
-
-Se você processássemos a primeira leitura sozinha, ela seria incompleta e sem sentido. O buffer recv_line atua como um acumulador, reunindo esses fragmentos até que a mensagem completa possa ser reconhecida e interpretada.
+Como ilustrado no exemplo acima, se fosse processado a primeira leitura sozinha, ela seria incompleta e sem sentido. Portanto, o buffer `recv_line` atua como um acumulador, reunindo esses fragmentos até que a mensagem completa possa ser reconhecida e interpretada.
 
 ## Descreva como você detecta o final de uma mensagem e por que o caractere '\n' é importante.
 Dado que firmware no ESP32 esta programado para sempre adicionar este caractere ao final de suas respostas, podemos usar o '\n' como mecanismos de detecção de final de uma linha.
