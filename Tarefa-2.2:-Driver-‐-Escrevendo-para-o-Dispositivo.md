@@ -168,5 +168,8 @@ static int usb_write_serial(char *cmd, int param)
 ```
 
 ## Prototipagem Física e Simulação na placa física ESP32 (DEPLOYMENT)
+Imagem com configuração de prototipação e executando mensagem de envio para acender o LED.
+
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/9beba4ac-bcf9-4d24-8031-395d9aa398b4" />
 
 
