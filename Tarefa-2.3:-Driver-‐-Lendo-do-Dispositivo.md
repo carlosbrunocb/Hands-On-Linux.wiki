@@ -26,7 +26,7 @@
   - 1ª leitura: "RES GE"
   - 2ª leitura: "T_LDR"
   - 3ª leitura: " 450\n"
-- [X] Ativar o Teste no `usb_probe`. Na função `usb_probe`, descomente as linhas comentadas. Note que diferente da Tarefa 2.2, aqui NÃO enviamos comando GET_LDR - apenas aguardamos receber as mensagens periódicas do firmware.
+- [X] Ativar o Teste no `usb_probe`. Na função `usb_probe`, descomente as linhas comentadas. Note que diferente da Tarefa 2.2, aqui NÃO será enviado o comando GET_LDR - apenas será aguardamos receber as mensagens periódicas do firmware.
 - [X] Compilar e Testar. Execute make para compilar. Carregue o driver com **`sudo insmod serial_read_2025.ko`** e verifique o dmesg.
 
 **Responsáveis e Contribuições**
