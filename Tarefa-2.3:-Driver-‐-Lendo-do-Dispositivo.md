@@ -59,9 +59,9 @@ Se o **`\n`** for encontrado (`p != NULL`), significa que todos os fragmentos da
 
 Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mais dados e acumular no `recv_line`.
 
-## Inclua o trecho de código completo da função usb_read_serial implementada.
+## Trecho do código (função `usb_read_serial`)
 
-```c
+```cpp
 static int usb_read_serial(void) {
     int ret, actual_size;
     int recv_size = 0;  // Quantidade de caracteres já recebidos em recv_line
