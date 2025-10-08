@@ -222,7 +222,7 @@ Execução do código do firmware na plataforma wokwi, simulador virtual da plac
 ## Prototipagem Física e Simulação na placa física ESP32 (DEPLOYMENT)
 Imagem da configuração do circuito prototipado.
 
-<img width="960" alt="image" src="https://github.com/user-attachments/assets/356aacbc-690a-455d-a460-e383d864ce76" />
+<img width="512" alt="image" src="https://github.com/user-attachments/assets/356aacbc-690a-455d-a460-e383d864ce76" />
 
 Imagem da saída no Serial Monitor
 
