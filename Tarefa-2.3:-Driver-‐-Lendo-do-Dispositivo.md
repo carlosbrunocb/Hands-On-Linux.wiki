@@ -59,6 +59,22 @@ Se o **`\n`** for encontrado (`p != NULL`), significa que todos os fragmentos da
 
 Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mais dados e acumular no `recv_line`.
 
+## Processamento das mensagens recebidas
+
+### Extração do valor numérico da string de resposta 
+Quando toda a mensagem é recebida pela detecção do caractere **`'\n'`** indicando que é o final da mensagem. O **`'\n'`** é substituído por **`'\0'`** que indica o final de string, em seguida, a string resultante é passado para a função sscanf para que o valor numérico seja extraído.
+(ex: extrair 450 de "RES GET_LDR 450\n").
+A explicação do formato sscanf é:
+
+- "RES ": Espera e consome a string literal "RES " no início da resposta.
+
+- %*s: Espera e consome uma string (o nome do comando, ex: "GET_LDR" ou "SET_LED"), mas o asterisco (*) faz com que o sscanf descarte esse valor, ou seja, ele não é armazenado em nenhuma variável.
+
+- %d: Espera e armazena um número inteiro (o valor da resposta, ex: 450) na variável de saída value.
+
+- == 1: A função retorna o número de itens que foram lidos e atribuídos com sucesso. Ao verificar se o retorno é 1, garantimos que o valor numérico (%d) foi extraído corretamente.
+
+
 ## Trecho do código (função `usb_read_serial`)
 
 ```cpp
@@ -135,18 +151,7 @@ static int usb_read_serial(void) {
 }
 ```
 
-## Explique como você extraiu o valor numérico da string de resposta (ex: extrair 450 de "RES GET_LDR 450\n").
-Após detectar o \n (e substituí-lo por \0 para terminar a string), o valor numérico é extraído da string de resposta usando a função sscanf.
 
-A explicação do formato sscanf é:
-
-- "RES ": Espera e consome a string literal "RES " no início da resposta.
-
-- %*s: Espera e consome uma string (o nome do comando, ex: "GET_LDR" ou "SET_LED"), mas o asterisco (*) faz com que o sscanf descarte esse valor, ou seja, ele não é armazenado em nenhuma variável.
-
-- %d: Espera e armazena um número inteiro (o valor da resposta, ex: 450) na variável de saída value.
-
-- == 1: A função retorna o número de itens que foram lidos e atribuídos com sucesso. Ao verificar se o retorno é 1, garantimos que o valor numérico (%d) foi extraído corretamente.
 
 ## Listar as dificuldades encontradas (ex: timeouts, parsing do buffer, fragmentação) e as soluções aplicadas.
 Tivemos dificuldade em carregar o driver na primeira vez pois os drivers do arduino ide, cp210x e usbserial, já estavam carregados. Tivemos que remover esses drivers para carregar os drivers implementados. Dessa forma, conseguimos executar com sucesso.
