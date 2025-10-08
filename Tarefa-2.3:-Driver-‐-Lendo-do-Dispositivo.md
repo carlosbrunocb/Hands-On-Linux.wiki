@@ -65,16 +65,15 @@ Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mai
 Quando toda a mensagem é recebida pela detecção do caractere **`'\n'`** indicando que é o final da mensagem. O **`'\n'`** é substituído por **`'\0'`** que indica o final de string, em seguida, a string resultante é passado para a função sscanf para que o valor numérico seja extraído.
 (ex: extrair 450 de "RES GET_LDR 450\n").
 
-A funcionamento do formato sscanf [instrução: **`sscanf(recv_line, "RES %*s %d", &value)`**]:
+A funcionamento do função sscanf [instrução: **`sscanf(recv_line, "RES %*s %d", &value)  == 1`**]:
 
-- "RES ": Espera e consome a string literal "RES " no início da resposta.
+- **`"RES "`**: Identifica o padrão da menssagem iniciado com **RES** como padrão esperado e consome a string literal "RES " no início da resposta.
 
-- %*s: Espera e consome uma string (o nome do comando, ex: "GET_LDR" ou "SET_LED"), mas o asterisco (*) faz com que o sscanf descarte esse valor, ou seja, ele não é armazenado em nenhuma variável.
+- **`%*s`**: Identifica o padrão como uma string qualquer (espera como padrão um palavra) e a consome (no problema em específico seriam os possíveis nomes dos comandos, ex: **`"GET_LDR"`** ou **`"SET_LED"`**). O asterisco (*) usado no decodificador do parâmetro informar que o valor deve ser descartado pelo o sscanf, ou seja, ele não é armazenado em nenhuma variável.
 
-- %d: Espera e armazena um número inteiro (o valor da resposta, ex: 450) na variável de saída value.
+- **`%d`**: Armazena um número inteiro (o valor da resposta, ex: 450) na variável de saída **`value`**.
 
-- == 1: A função retorna o número de itens que foram lidos e atribuídos com sucesso. Ao verificar se o retorno é 1, garantimos que o valor numérico (%d) foi extraído corretamente.
-
+- **`== 1`**: A função retorna o número de itens que foram lidos e atribuídos com sucesso. Ao verificar se o retorno é 1, garantimos que o valor numérico (%d) foi extraído corretamente.
 
 ## Trecho do código (função `usb_read_serial`)
 
