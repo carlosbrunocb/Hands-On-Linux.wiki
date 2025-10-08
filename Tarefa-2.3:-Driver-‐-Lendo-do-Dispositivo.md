@@ -34,7 +34,10 @@
 - **`Carlos Bruno e Tiago`** :: Implementação do código, simulação wokwi e relatório.
 - **`Tiago`** :: Montagem da prototipação e simulação física.
 
-## Print da execução do driver
+## Mensagens de Logs enviando status de comunicação com placa ESP32
+Imagem com ilustração de execução do driver para a placa ESP32
+<img width="2050" alt="image" src="https://github.com/user-attachments/assets/843fb4e2-6318-4763-b5e7-b01bdd35a388" />
+
 <img width="1234" height="1046" alt="image" src="https://github.com/user-attachments/assets/fe9dce7a-6e25-4698-b9da-4b647b5da37f" />
 
 ## Explique por que é necessário usar um buffer (recv_line) para acumular dados e não processar cada leitura individualmente.
