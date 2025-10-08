@@ -63,9 +63,8 @@ Se não for encontrado, o loop continua chamando `usb_bulk_msg` para receber mai
 
 ### Extração do valor numérico da string de resposta 
 Quando toda a mensagem é recebida pela detecção do caractere **`'\n'`** indicando que é o final da mensagem. O **`'\n'`** é substituído por **`'\0'`** que indica o final de string, em seguida, a string resultante é passado para a função sscanf para que o valor numérico seja extraído.
-(ex: extrair 450 de "RES GET_LDR 450\n").
 
-A funcionamento do função sscanf [instrução: **`sscanf(recv_line, "RES %*s %d", &value)  == 1`**]:
+A funcionamento do função sscanf [instrução: **`sscanf(recv_line, "RES %*s %d", &value)  == 1`**, ex.: extrair **`450`** de **`"RES GET_LDR 450\n"`**.]:
 
 - **`"RES "`**: Identifica o padrão da menssagem iniciado com **RES** como padrão esperado e consome a string literal "RES " no início da resposta.
 
@@ -151,9 +150,5 @@ static int usb_read_serial(void) {
 }
 ```
 
-
-
-## Listar as dificuldades encontradas (ex: timeouts, parsing do buffer, fragmentação) e as soluções aplicadas.
-Tivemos dificuldade em carregar o driver na primeira vez pois os drivers do arduino ide, cp210x e usbserial, já estavam carregados. Tivemos que remover esses drivers para carregar os drivers implementados. Dessa forma, conseguimos executar com sucesso.
-
-
+## Problemas encontrados e Soluções aplicadas
+Problemas com a primeira tentativa de carregar o driver personalizado devido ao carregamento automático pelo Linux do driver genérico padrão de comunicação da porta usb com placa ESP32, o **cp210x** e **usbserial**. A solução aplicada implica na remoção desse driver para carregar o driver implementado.
